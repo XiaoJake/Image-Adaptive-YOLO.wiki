@@ -1,0 +1,4 @@
+https://mp.weixin.qq.com/s?__biz=MzU1MjY4MTA1MQ==&mid=2247590494&idx=2&sn=e93c12b998f3b419c7c798657a8ca917&chksm=fbfd496acc8ac07c5d51805c948ffe242cbeb71c54b70862d55a532c9e5c6351f0dd2a9ce739&mpshare=1&scene=23&srcid=1218iIBNbvSFbxifQ0FQEE31&sharer_sharetime=1639828261220&sharer_shareid=040ce859203a3ad6dcf8281210787564#rd
+
+在恶劣天气条件下拍摄的图像，由于特定天气信息的干扰，能见度较差，导致目标检测困难。为了解决这一挑战，本文提出了一种图像自适应检测框架，通过去除特定天气信息并揭示更多潜在信息。如图2所示，整个管道由一个基于cnn的参数预测器(CNNPP)、一个可微分图像处理模块(DIP)和一个检测网络组成。首先调整输入图像的大小为256x256，并将其输入到CNN-PP，以预测DIP的参数。然后，将经过DIP模块滤波后的图像作为YOLOv3检测器的输入。作者提出了一种端到端的混合数据训练方案，该方案具有检测损失，使CNN-PP能够学习适当的DIP，以弱监督方式增强图像的目标检测。
+
